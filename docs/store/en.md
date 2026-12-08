@@ -61,8 +61,8 @@ skull,king,score,scorepad,points,card,game,pirate,tricks,bidding,tabletop,boardg
 
 ## What's new in this version
 
-RASCAL SCORING FIXED
-A player who misses their bid by a single trick now keeps half of their capture bonuses, as the official Rascal rules say.
+CORRECTING A PAST ROUND
+Once the correction is validated, the game picks up where it was, without validating the later rounds again. The table of a round already played no longer changes.
 
-EXPANSION BONUSES FIXED
-The suited 7s and 8s, Davy Jones's Locker and the captured First Mate finally count their points: the app recorded them without adding them to the score.
+MORE RELIABLE GAMES
+An interruption no longer leaves a half-saved round, and import refuses a backup it cannot read instead of getting the scores wrong.
