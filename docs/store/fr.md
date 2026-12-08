@@ -61,8 +61,8 @@ skull,king,score,points,compteur,cartes,pirate,plis,manche,barème,soirée,jeu,s
 
 ## Nouveautés de cette version
 
-DÉCOMPTE RASCAL CORRIGÉ
-À un pli près de sa mise, un joueur garde désormais la moitié de ses bonus de capture, comme le prévoit la règle officielle de Rascal.
+CORRECTION D'UNE MANCHE PASSÉE
+Une fois la correction validée, la partie reprend là où elle en était, sans revalider les manches suivantes. La table d'une manche déjà jouée ne change plus.
 
-BONUS DE L'EXTENSION CORRIGÉS
-Les 7 et les 8 de couleur, le Casier de Davy Jones et le Second capturé comptent enfin leurs points : l'app les enregistrait sans les ajouter au score.
+PARTIES PLUS FIABLES
+Une interruption ne laisse plus de manche à moitié enregistrée, et l'import refuse une sauvegarde qu'il ne sait pas lire au lieu de fausser les scores.
