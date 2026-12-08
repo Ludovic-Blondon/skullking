@@ -61,8 +61,8 @@ skull,king,puntos,puntuacion,contador,cartas,pirata,bazas,ronda,mesa,juego,parti
 
 ## Novedades de esta versión
 
-PUNTUACIÓN RASCAL CORREGIDA
-Quien falla su apuesta por una sola baza conserva ahora la mitad de sus bonus de captura, como dicen las reglas oficiales de Rascal.
+CORREGIR UNA RONDA PASADA
+Al validar la corrección, la partida sigue donde estaba, sin volver a validar las rondas siguientes. La mesa de una ronda ya jugada ya no cambia.
 
-BONUS DE LA EXPANSIÓN CORREGIDOS
-Los 7 y los 8 de color, el Cofre de Davy Jones y el Segundo capturado por fin suman sus puntos: la app los registraba sin añadirlos a la puntuación.
+PARTIDAS MÁS FIABLES
+Una interrupción ya no deja una ronda guardada a medias, y la importación rechaza una copia que no sabe leer en lugar de falsear las puntuaciones.

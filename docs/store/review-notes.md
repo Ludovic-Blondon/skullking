@@ -46,9 +46,9 @@ No credentials, no sample file and no setup are required. Everything is availabl
 
 DEVICE MODELS AND OPERATING SYSTEMS TESTED
 
-- iPhone 15 Pro, physical device, iOS 27.0.1 — this version was installed and launched on it
-  as a signed release build.
-- iPhone 17 Pro simulator, iOS 26.2 — release build launched, Rascal rounds played.
+- iPhone 15 Pro, physical device, iOS 27 — this version was installed on it as a signed release
+  build; games played and past rounds corrected.
+- iPhone 17 Pro simulator, iOS 26 — release build launched, end-to-end test flows run.
 
 EXTERNAL SERVICES, TOOLS AND PLATFORMS
 
@@ -82,7 +82,8 @@ scores from numbers the user types in.
 
 WHAT IS NEW IN THIS VERSION
 
-Version 1.1.2 fixes two scoring bugs, with no new feature. In the optional Rascal variant, a
-player one trick off their bid now keeps half of their capture bonuses, per the official Rascal
-scoring sheet. The optional expansion's bonuses (suited 7s and 8s, Davy Jones's Locker, First
-Mate) were recorded but never added to the score. The app also adopts the iOS scene lifecycle.
+Version 1.1.3 contains fixes only, with no new feature. After a past round is corrected, the
+game returns to the round it had reached instead of requiring every later round to be validated
+again, and the table of a round already played can no longer change. Writes that span several
+records are now atomic, so an interruption cannot leave a half-saved round. Backup import rejects
+a file it cannot fully read. The app is now built with Expo SDK 58.

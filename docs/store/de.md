@@ -61,8 +61,8 @@ skull,king,punkte,zaehler,zettel,karten,pirat,stiche,ansage,runde,spieleabend,br
 
 ## Neu in dieser Version
 
-RASCAL-WERTUNG KORRIGIERT
-Wer seine Ansage um genau einen Stich verfehlt, behält jetzt die Hälfte seiner Fang-Boni, wie es die offiziellen Rascal-Regeln vorsehen.
+KORREKTUR EINER FRÜHEREN RUNDE
+Nach der bestätigten Korrektur geht die Partie dort weiter, wo sie war, ohne die folgenden Runden erneut zu bestätigen. Der Tisch einer bereits gespielten Runde ändert sich nicht mehr.
 
-ERWEITERUNGS-BONI KORRIGIERT
-Die farbigen 7er und 8er, Davy Jones' Kiste und der gefangene Erste Maat zählen endlich ihre Punkte: Die App hat sie erfasst, aber nicht zur Wertung addiert.
+ZUVERLÄSSIGERE PARTIEN
+Eine Unterbrechung hinterlässt keine halb gespeicherte Runde mehr, und der Import lehnt eine unlesbare Sicherung ab, statt die Punkte zu verfälschen.
