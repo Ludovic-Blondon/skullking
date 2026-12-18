@@ -32,12 +32,13 @@ donnant à la variante son propre identifiant, son propre nom et son propre sche
 deux conteneurs, deux historiques.
 
 ```bash
+source credentials/asc.env
 APP_VARIANT=dev npx expo prebuild -p ios --clean
 xcodebuild -workspace ios/SkullScoresdev.xcworkspace -scheme SkullScoresdev \
   -configuration Release -destination "id=<UDID de l'iPhone>" \
   -allowProvisioningUpdates -authenticationKeyPath "$PWD/credentials/asc-api-key.p8" \
-  -authenticationKeyID <Key ID> -authenticationKeyIssuerID <Issuer ID> \
-  CODE_SIGN_STYLE=Automatic DEVELOPMENT_TEAM=5TGLY9NLV5 build
+  -authenticationKeyID "$EXPO_ASC_KEY_ID" -authenticationKeyIssuerID "$EXPO_ASC_ISSUER_ID" \
+  CODE_SIGN_STYLE=Automatic DEVELOPMENT_TEAM="$EXPO_APPLE_TEAM_ID" build
 xcrun devicectl device install app --device <UDID de l'iPhone> \
   ~/Library/Developer/Xcode/DerivedData/SkullScoresdev-*/Build/Products/Release-iphoneos/SkullScoresdev.app
 ```
